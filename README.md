@@ -113,8 +113,6 @@ SPEAKER_GUID=928c3b95-9c12-466b-a2ba-e4c294706a27
 | `COMMAND_ROUTING_PREFIX` | Prefix routing key | `tnwk.commands.speaker` |
 | `SPEAKER_GUID` | GUID unik perangkat speaker | `928c3b95-...` |
 
-> ⚠️ **Jangan commit file `.env` ke repository!** Pastikan `.env` sudah masuk ke `.gitignore`.
-
 ---
 
 ## 🎮 Usage
@@ -122,7 +120,7 @@ SPEAKER_GUID=928c3b95-9c12-466b-a2ba-e4c294706a27
 ### Start the Application
 
 ```bash
-node index.js
+node speakerClient.js
 ```
 
 ### Expected Output
@@ -209,7 +207,7 @@ ALARM OFF - suara hewan berhenti
 
 ```
 ews-speaker-simulation/
-├── index.js              # Entry point & main logic
+├── speakerClient.js       # Entry point & main logic
 ├── .env                  # Environment variables (ignored by git)
 ├── .gitignore            # Git ignore rules
 ├── package.json          # Dependencies & scripts
